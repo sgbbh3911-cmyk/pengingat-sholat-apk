@@ -1,3 +1,14 @@
-plugins {
-    id 'com.android.application' version '8.7.3' apply false
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'id.temanibadah.pengingatsholat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'id.temanibadah.pengingatsholat'
+        minSdk 23
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
 }
